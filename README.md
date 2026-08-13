@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Ali</h1>
-<h2>DevOps Engineer</h2>
+<h2>DevOps Engineer & SRE</h2>
 
 - Email: ali99kalbasi82@gmail.com
 
