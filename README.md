@@ -2,7 +2,7 @@
 <h2>DevOps Engineer & SRE</h2>
 
 - Email: ali99kalbasi82@gmail.com
-- Website: https://alchkalbasi.ir/
+- Website and Blog: https://alchkalbasi.ir
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
