@@ -26,5 +26,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/packer/packer-original.svg" height="40" alt="packer logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="40" alt="gitlab logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/podman/podman-original.svg" height="40" alt="podman logo"  />
+  <img src="https://mikrotik.com/logo/library/logo/PNG/MT_Symbol_Line_Black.png" height="40" alt="mikrotik logo"  />
+  <img src="https://zonalogo.com/assets/caddy-logo-png-svg.webp?asset=3181" height="40" alt="caddy logo"  />
     </a>
 </p>
