@@ -29,5 +29,7 @@
   <img src="https://mikrotik.com/logo/library/logo/PNG/MT_Symbol_Line_Black.png" height="40" alt="mikrotik logo"  />
   <img src="https://static.cdnlogo.com/logos/c/31/caddy_thumb.png" height="40" alt="caddy logo"  />
   <img src="https://miro.medium.com/1*osJkfFSQN2Cqm14sPnQdHQ.png" height="40" alt="haproxy logo"  />
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/K6-logo.svg/1280px-K6-logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" height="40" alt="k6 logo"  />
+  <img src="https://media.licdn.com/dms/image/v2/C4D12AQEaE_Nmtng9oQ/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1549733959621?e=2147483647&v=beta&t=vTa9fQHXXMEFW54e94seSgEGaDE2wnWapypqGjyAjeY" height="40" alt="haproxy logo"  />
     </a>
 </p>
