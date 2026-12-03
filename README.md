@@ -28,5 +28,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/podman/podman-original.svg" height="40" alt="podman logo"  />
   <img src="https://mikrotik.com/logo/library/logo/PNG/MT_Symbol_Line_Black.png" height="40" alt="mikrotik logo"  />
   <img src="https://static.cdnlogo.com/logos/c/31/caddy_thumb.png" height="40" alt="caddy logo"  />
+  <img src="https://miro.medium.com/1*osJkfFSQN2Cqm14sPnQdHQ.png" height="40" alt="haproxy logo"  />
     </a>
 </p>
