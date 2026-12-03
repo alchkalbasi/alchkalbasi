@@ -30,6 +30,6 @@
   <img src="https://static.cdnlogo.com/logos/c/31/caddy_thumb.png" height="40" alt="caddy logo"  />
   <img src="https://miro.medium.com/1*osJkfFSQN2Cqm14sPnQdHQ.png" height="40" alt="haproxy logo"  />
   <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/K6-logo.svg/1280px-K6-logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" height="40" alt="k6 logo"  />
-  <img src="https://jeremyjeanson.gallerycdn.vsassets.io/extensions/jeremyjeanson/locust-extension/0.0.3/1639068418599/Microsoft.VisualStudio.Services.Icons.Default" height="40" alt="haproxy logo"  />
+  <img src="https://jeremyjeanson.gallerycdn.vsassets.io/extensions/jeremyjeanson/locust-extension/0.0.3/1639068418599/Microsoft.VisualStudio.Services.Icons.Default" height="40" alt="locust logo"  />
     </a>
 </p>
